@@ -3,8 +3,18 @@ Peruskäyttöjärjestelmä on **Windows 11 Enterprize** koontikäännös `xxxxxx
 
 # Apuohjelmat
 * ShareX-kuvakaappaus
-* Git-Hub
-* WinSCP
-* PuTTY
+* Git-versiohallinta
+* WinSCP-tiedonsiirto-ohjelma
+* PuTTY-pääteohjelma
 
 # Sovellusohjelmat
+* VMWare Workstation Pro
+* Word
+* Excel
+* PowerPoint
+* PDFGear
+* Draw.io Desktop
+* Visual Studio Code
+* Github Desktop
+
+Lisäksi opettajan työasemaan asennetaan Windows-palvelimen etäpääkäyttötyökalut.
