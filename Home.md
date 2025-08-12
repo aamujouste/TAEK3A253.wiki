@@ -1,0 +1,16 @@
+# Windows 11 -työasemat
+Luokan A253 työasemat ovat *Lenovo XXX*-sarjan tietokoneita.
+
+## Koneen perustiedot
+| Komponentti | Arvo |
+|---|---|
+Prosessori | ?
+Keskusmuisti | ?
+1. Levy | ?
+Näytönohjain | ?
+Verkkokortti | ?
+Äänikortti | ?
+
+## Koneiden nimet ja osoitteet
+Koneet nimetään seuraavalla tavalla:`WSEK3A253-00`, jossa kaksi viimeistä numeroa ovat koneen sijainti luokassa
+|  |  |
