@@ -12,7 +12,7 @@ Verkkokortti | ?
 Äänikortti | ?
 
 ## Koneiden nimet ja osoitteet
-Koneet nimetään seuraavalla tavalla:`WSEK3A253-00`, jossa kaksi viimeistä numeroa ovat koneen sijainti luokassa. Opettajan kone saa numeron `00`. Luokan muut koneet numeroidaan eturivistä alkaen vasemmalta oikealle.
+Koneet nimetään seuraavalla tavalla:`WSEK3A253-00`, jossa kaksi viimeistä numeroa ovat koneen sijainti luokassa. Opettajan kone saa numeron `00`. Luokan muut koneet numeroidaan juoksevasti eturivistä alkaen vasemmalta oikealle.
 | Koneen nimi | MAC-osoite | IP-osoite |
 |---|---|---|
 WSEK3A253-00 | ? | ?
