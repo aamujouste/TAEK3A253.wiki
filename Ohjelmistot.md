@@ -18,3 +18,8 @@ Peruskäyttöjärjestelmä on **Windows 11 Enterprize** koontikäännös `xxxxxx
 * Github Desktop
 
 Lisäksi opettajan työasemaan asennetaan Windows-palvelimen etäpääkäyttötyökalut.
+
+```powershell
+$Tiedosto = C:\Users\adm\documents\settings.cfg
+$Tiedosto | Out-Gridview
+```
