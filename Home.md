@@ -6,7 +6,7 @@ Luokan A253 työasemat ovat *Lenovo XXX*-sarjan tietokoneita.
 |---|---|
 Prosessori | ?
 Keskusmuisti | ?
-1.Levy | ?
+1. Levy | ?
 Näytönohjain | ?
 Verkkokortti | ?
 Äänikortti | ?
