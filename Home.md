@@ -16,5 +16,5 @@ Verkkokortti | Realtek PCIe GbE ajuri: `rt640x64.sys`
 ## Koneiden nimet ja osoitteet
 Koneet nimetään seuraavalla tavalla:`WSEK3A253-00`, jossa kaksi viimeistä numeroa ovat koneen sijainti luokassa. Opettajan kone saa numeron `00`. Luokan muut koneet numeroidaan juoksevasti eturivistä alkaen vasemmalta oikealle.
 | Koneen nimi | MAC-osoite | IP-osoite |
-|---|---|---|
+|WSEK3A253-15|C8-53-09-35-AD-2B|192.168.253.220|
 WSEK3A253-00 | ? | ?
