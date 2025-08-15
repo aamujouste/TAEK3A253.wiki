@@ -14,7 +14,7 @@ Peruskäyttöjärjestelmänä on **Windows 11 Pro 24H2** koontikäännös `26100
 * PowerPoint
 * PDFGear
 * Draw.io Desktop
-* Visual Studio Code
+* Visual Studio Code | https://code.visualstudio.com/docs/setup/windows#_install-vs-code-on-windows
 * Github Desktop
 
 Lisäksi opettajan työasemaan asennetaan Windows-palvelimen etäpääkäyttötyökalut.
