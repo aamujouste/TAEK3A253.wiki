@@ -1,6 +1,6 @@
 # Windows 11 -työasemat
 
-# Repositorion osoite: github.com/
+# Repositorion osoite: [github.com/](https://github.com/aamujouste/TAEK3A253/wiki)
 Luokan A253 työasemat ovat **Lenovo ThinkCentre**-sarjan tietokoneita.
 
 ## Koneen perustiedot
