@@ -1,5 +1,5 @@
-# Käyttöjärjestelmät
-Peruskäyttöjärjestelmä on **Windows 11 Enterprize** koontikäännös `xxxxxx`
+# Käyttöjärjestelmä
+Peruskäyttöjärjestelmänä on **Windows 11 Enterprize** koontikäännös `xxxxxx`
 
 # Apuohjelmat
 * ShareX-kuvakaappaus
