@@ -1,6 +1,6 @@
 # Windows 11 -työasemat
 
-# Repositorion osoite: [github.com/](https://github.com/aamujouste/TAEK3A253/wiki)
+# Repositorion osoite: github.com/https://github.com/aamujouste/TAEK3A253/wiki
 Luokan A253 työasemat ovat **Lenovo ThinkCentre**-sarjan tietokoneita.
 
 ## Koneen perustiedot
@@ -11,7 +11,7 @@ Keskusmuisti | 32 GB
 1.Levy | 1 TB
 Näytönohjain | Radeon 780M Graphics
 Verkkokortti | Realtek PCIe GbE ajuri: `rt640x64.sys`
-Äänikortti | 
+Äänikortti | AMD High Definition Audio / Realtek Audio
 
 ## Koneiden nimet ja osoitteet
 Koneet nimetään seuraavalla tavalla:`WSEK3A253-00`, jossa kaksi viimeistä numeroa ovat koneen sijainti luokassa. Opettajan kone saa numeron `00`. Luokan muut koneet numeroidaan juoksevasti eturivistä alkaen vasemmalta oikealle.
